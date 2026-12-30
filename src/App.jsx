@@ -8,7 +8,6 @@ import FloatingWhatsApp from "./FloatingWhatsApp";
 import FloatingCall from "./FloatingContact";
 import Servicepage from "./Servicepage";
 import PrivacyPolicy from "./PrivacyPolicy";
-import Footer from "./Footer";
 
 const App = () => {
   return (
@@ -43,7 +42,7 @@ const App = () => {
       </main>
 
       {/* Website Footer */}
-      <Footer />
+   
 
       {/* Floating WhatsApp Button */}
       <FloatingWhatsApp />
